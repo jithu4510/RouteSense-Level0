@@ -1,0 +1,116 @@
+raw_row_id,delivery_id,estimate_id,estimate_value,estimate_unit,estimate_type,made_at,recorded_at,source_file,raw_note
+ER-0001,DEL-0001,EST-0001,20,minutes,initial,2026-12-08T14:00:00,2026-12-08T14:01:00,messages_batch_01.csv,FIXED_SCENARIO: Quoted 20 minutes at pickup.
+ER-0002,DEL-0002,EST-0002,20,minutes,initial,2026-12-09T12:30:00,2026-12-09T12:31:00,messages_batch_01.csv,FIXED_SCENARIO: Quoted 20 minutes at pickup.
+ER-0003,DEL-0003,EST-0003A,22,minutes,initial,2026-12-10T17:15:00,2026-12-10T17:16:00,messages_batch_01.csv,FIXED_SCENARIO: First ETA quoted at pickup (22 min).
+ER-0004,DEL-0003,EST-0003B,31,minutes,update,2026-12-10T17:27:00,2026-12-10T17:28:00,messages_batch_01.csv,FIXED_SCENARIO: Mid-trip ETA update (31 min from pickup) after road congestion.
+ER-0005,DEL-0004,EST-0004,20,minutes,initial,2026-12-10T23:50:00,2026-12-10T23:51:00,messages_batch_01.csv,FIXED_SCENARIO: Midnight crossing initial ETA.
+ER-0006,DEL-0005,EST-0005,12,minutes,initial,2026-12-11T15:30:00,2026-12-11T15:31:00,messages_batch_01.csv,FIXED_SCENARIO: ETA on arrival-before-pickup case.
+ER-0007,DEL-0006,EST-0006,16,minutes,initial,2026-12-11T11:10:00,2026-12-11T11:11:00,messages_batch_01.csv,FIXED_SCENARIO: Near-identical pair message 1.
+ER-0008,DEL-0007,EST-0007,16,minutes,initial,2026-12-11T11:11:00,2026-12-11T11:12:00,messages_batch_01.csv,FIXED_SCENARIO: Near-identical pair message 2.
+ER-0009,DEL-0008,EST-0008,13,minutes,initial,2026-12-12T10:00:00,2026-12-12T10:01:00,messages_batch_01.csv,FIXED_SCENARIO: Original ETA message for DEL-0008.
+ER-0010,DEL-0008,EST-0008,13,minutes,initial,2026-12-12T10:00:00,2026-12-12T10:01:00,messages_batch_01.csv,FIXED_SCENARIO: Original ETA message for DEL-0008.
+ER-0011,DEL-0009,EST-0009,13,minutes,initial,2026-12-08T16:10:00,2026-12-08T16:11:00,messages_batch_01.csv,FIXED_SCENARIO: Repeat trip message 1.
+ER-0012,DEL-0010,EST-0010,13,minutes,initial,2026-12-15T16:15:00,2026-12-15T16:16:00,messages_batch_02.csv,FIXED_SCENARIO: Repeat trip message 2.
+ER-0013,DEL-0011,EST-0011,22,minutes,initial,2026-12-13T18:05:00,2026-12-13T18:06:00,messages_batch_02.csv,FIXED_SCENARIO: Initial ETA before road closure.
+ER-0014,DEL-0012,EST-0012,21,minutes,initial,2026-12-14T13:10:00,2026-12-14T13:11:00,messages_batch_02.csv,FIXED_SCENARIO: ETA recorded; drop-off time missing.
+ER-0015,DEL-0013,EST-0013,,,initial,2026-12-14T15:00:00,2026-12-14T15:01:00,messages_batch_02.csv,FIXED_SCENARIO: Missing estimate_value and estimate_unit.
+ER-0016,DEL-0014,EST-0014,14,minutes,initial,2026-12-15T11:20:00,2026-12-15T11:21:00,messages_batch_02.csv,FIXED_SCENARIO: Initial ETA for unfinished-with-arrival case.
+ER-0017,DEL-0015,EST-0015,16,minutes,initial,2026-12-15T15:54:00,2026-12-15T15:55:00,messages_batch_02.csv,FIXED_SCENARIO: ETA made_at precedes pickup_at.
+ER-0018,DEL-0016,EST-0016,19,minutes,initial,2026-12-16T12:29:00,2026-12-16T12:30:00,messages_batch_02.csv,FIXED_SCENARIO: ETA made_at well after pickup_at (+9 min).
+ER-0019,DEL-0017,EST-0017,12,minutes,initial,2026-12-16T15:26:00,2026-12-16T15:27:00,messages_batch_02.csv,FIXED_SCENARIO: ETA made_at after arrival_at.
+ER-0020,DEL-0018,EST-0018,13,minutes,initial,2026-12-17T09:41:00,2026-12-17T09:38:00,messages_batch_02.csv,FIXED_SCENARIO: recorded_at earlier than made_at.
+ER-0021,DEL-0019,EST-0019A,18,minutes,initial,2026-12-17T17:30:00,2026-12-17T17:31:00,messages_batch_02.csv,FIXED_SCENARIO: Conflicting initial ETA 1 of 2.
+ER-0022,DEL-0019,EST-0019B,21,minutes,initial,2026-12-17T17:31:00,2026-12-17T17:32:00,messages_batch_02.csv,FIXED_SCENARIO: Conflicting initial ETA 2 of 2.
+ER-0023,DEL-0020,EST-0020,14,minutes,initial,2026-12-18T11:00:00,2026-12-18T11:01:00,messages_batch_02.csv,FIXED_SCENARIO: EST-0020 version A (14 min).
+ER-0024,DEL-0020,EST-0020,19,minutes,initial,2026-12-18T11:00:00,2026-12-18T11:02:00,messages_batch_02.csv,FIXED_SCENARIO: EST-0020 version B (19 min).
+ER-0025,DEL-0021,EST-0021,13,minutes,initial,2026-12-18T14:21:00,2026-12-18T14:19:00,messages_batch_02.csv,FIXED_SCENARIO: Bad ETA timestamp on cancelled trip.
+ER-0026,DEL-0022,EST-0022,21,minutes,initial,2026-12-20T19:40:00,2026-12-20T19:41:00,messages_batch_02.csv,FIXED_SCENARIO: Initial ETA for active unfinished trip.
+ER-0027,DEL-0023,EST-0023,20,minutes,initial,2026-12-20T19:44:00,2026-12-20T19:45:00,messages_batch_02.csv,FIXED_SCENARIO: Initial ETA for active unfinished trip.
+ER-0028,DEL-0024,EST-0024,20,minutes,initial,2026-12-20T19:48:00,2026-12-20T19:49:00,messages_batch_02.csv,FIXED_SCENARIO: Initial ETA for active unfinished trip.
+ER-0029,DEL-0025,EST-0025,18,minutes,initial,2026-12-20T19:51:00,2026-12-20T19:52:00,messages_batch_02.csv,FIXED_SCENARIO: Initial ETA for active unfinished trip.
+ER-0030,DEL-0026,EST-0026,19,minutes,initial,2026-12-20T19:55:00,2026-12-20T19:56:00,messages_batch_02.csv,FIXED_SCENARIO: Initial ETA for active unfinished trip.
+ER-0031,DEL-0027,EST-0027,14,minutes,initial,2026-12-09T10:15:00,2026-12-09T10:16:00,messages_batch_02.csv,FIXED_SCENARIO: Initial ETA before cancellation.
+ER-0032,DEL-0028,EST-0028,20,minutes,initial,2026-12-11T13:05:00,2026-12-11T13:06:00,messages_batch_02.csv,FIXED_SCENARIO: Initial ETA before cancellation.
+ER-0033,DEL-0029,EST-0029,12,minutes,initial,2026-12-13T16:40:00,2026-12-13T16:41:00,messages_batch_02.csv,FIXED_SCENARIO: Initial ETA before cancellation.
+ER-0034,DEL-0030,EST-0030,19,minutes,initial,2026-12-16T18:25:00,2026-12-16T18:26:00,messages_batch_02.csv,FIXED_SCENARIO: Initial ETA before cancellation.
+ER-0035,DEL-0031,EST-0031,16,minutes,initial,2026-12-19T11:50:00,2026-12-19T11:51:00,messages_batch_02.csv,FIXED_SCENARIO: Initial ETA before cancellation.
+ER-0036,DEL-0032,EST-0032,13,minutes,initial,2026-12-19T14:15:00,2026-12-19T14:16:00,messages_batch_02.csv,FIXED_SCENARIO: Initial ETA logged but pickup_at missing.
+ER-0037,DEL-0033,EST-0033,24,minutes,initial,2026-12-10T12:49:00,2026-12-10T12:50:00,messages_batch_01.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0038,DEL-0034,EST-0034,17,minutes,initial,2026-12-19T13:44:00,2026-12-19T13:46:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0039,DEL-0035,EST-0035,18,minutes,initial,2026-12-15T16:53:00,2026-12-15T16:54:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0040,DEL-0036,EST-0036,16,minutes,initial,2026-12-12T17:15:00,2026-12-12T17:17:00,messages_batch_01.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0041,DEL-0037,EST-0037,12,minutes,initial,2026-12-20T10:53:00,2026-12-20T10:54:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0042,DEL-0038,EST-0038,12,minutes,initial,2026-12-18T15:47:00,2026-12-18T15:49:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0043,DEL-0039,EST-0039,25,minutes,initial,2026-12-13T19:33:00,2026-12-13T19:34:00,messages_batch_01.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0044,DEL-0040,EST-0040,12,minutes,initial,2026-12-18T15:34:00,2026-12-18T15:34:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0045,DEL-0041,EST-0041,10,minutes,initial,2026-12-12T16:17:00,2026-12-12T16:18:00,messages_batch_01.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0046,DEL-0042,EST-0042,23,minutes,initial,2026-12-13T14:00:00,2026-12-13T14:00:00,messages_batch_01.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0047,DEL-0043,EST-0043,9,minutes,initial,2026-12-07T14:39:00,2026-12-07T14:39:00,messages_batch_01.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0048,DEL-0044,EST-0044,21,minutes,initial,2026-12-10T12:07:00,2026-12-10T12:09:00,messages_batch_01.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0049,DEL-0045,EST-0045,18,minutes,initial,2026-12-10T19:08:00,2026-12-10T19:08:00,messages_batch_01.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0050,DEL-0046,EST-0046,28,minutes,initial,2026-12-14T13:57:00,2026-12-14T13:59:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0051,DEL-0047,EST-0047,17,minutes,initial,2026-12-10T10:37:00,2026-12-10T10:37:00,messages_batch_01.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0052,DEL-0048,EST-0048,10,minutes,initial,2026-12-16T14:38:00,2026-12-16T14:38:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0053,DEL-0049,EST-0049,25,minutes,initial,2026-12-14T18:00:00,2026-12-14T18:00:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0054,DEL-0050,EST-0050,15,minutes,initial,2026-12-14T16:41:00,2026-12-14T16:41:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0055,DEL-0051,EST-0051,10,minutes,initial,2026-12-10T15:33:00,2026-12-10T15:35:00,messages_batch_01.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0056,DEL-0052,EST-0052,27,minutes,initial,2026-12-18T12:35:00,2026-12-18T12:35:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0057,DEL-0053,EST-0053,17,minutes,initial,2026-12-20T18:40:00,2026-12-20T18:41:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0058,DEL-0054,EST-0054,10,minutes,initial,2026-12-13T10:55:00,2026-12-13T10:56:00,messages_batch_01.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0059,DEL-0055,EST-0055,24,minutes,initial,2026-12-13T17:02:00,2026-12-13T17:04:00,messages_batch_01.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0060,DEL-0056,EST-0056,25,minutes,initial,2026-12-07T18:02:00,2026-12-07T18:03:00,messages_batch_01.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0061,DEL-0057,EST-0057,25,minutes,initial,2026-12-11T18:20:00,2026-12-11T18:21:00,messages_batch_01.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0062,DEL-0058,EST-0058,21,minutes,initial,2026-12-16T17:31:00,2026-12-16T17:33:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0063,DEL-0059,EST-0059,16,minutes,initial,2026-12-10T13:11:00,2026-12-10T13:13:00,messages_batch_01.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0064,DEL-0060,EST-0060,18,minutes,initial,2026-12-09T09:57:00,2026-12-09T09:58:00,messages_batch_01.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0065,DEL-0061,EST-0061,19,minutes,initial,2026-12-16T17:49:00,2026-12-16T17:50:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0066,DEL-0062,EST-0062,10,minutes,initial,2026-12-14T14:19:00,2026-12-14T14:19:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0067,DEL-0063,EST-0063,16,minutes,initial,2026-12-15T19:27:00,2026-12-15T19:28:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0068,DEL-0064,EST-0064,22,minutes,initial,2026-12-20T18:35:00,2026-12-20T18:37:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0069,DEL-0065,EST-0065,14,minutes,initial,2026-12-15T09:59:00,2026-12-15T10:00:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0070,DEL-0066,EST-0066,8,minutes,initial,2026-12-14T09:47:00,2026-12-14T09:47:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0071,DEL-0067,EST-0067,11,minutes,initial,2026-12-18T15:51:00,2026-12-18T15:52:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0072,DEL-0068,EST-0068,20,minutes,initial,2026-12-18T14:08:00,2026-12-18T14:10:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0073,DEL-0069,EST-0069,28,minutes,initial,2026-12-08T18:24:00,2026-12-08T18:25:00,messages_batch_01.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0074,DEL-0070,EST-0070,13,minutes,initial,2026-12-20T11:18:00,2026-12-20T11:18:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0075,DEL-0071,EST-0071,14,minutes,initial,2026-12-16T15:35:00,2026-12-16T15:35:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0076,DEL-0072,EST-0072,22,minutes,initial,2026-12-11T17:30:00,2026-12-11T17:31:00,messages_batch_01.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0077,DEL-0073,EST-0073,23,minutes,initial,2026-12-18T19:18:00,2026-12-18T19:18:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0078,DEL-0074,EST-0074,15,minutes,initial,2026-12-15T16:45:00,2026-12-15T16:45:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0079,DEL-0075,EST-0075,17,minutes,initial,2026-12-16T10:11:00,2026-12-16T10:12:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0080,DEL-0076,EST-0076,8,minutes,initial,2026-12-13T16:37:00,2026-12-13T16:38:00,messages_batch_01.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0081,DEL-0077,EST-0077,13,minutes,initial,2026-12-11T16:45:00,2026-12-11T16:45:00,messages_batch_01.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0082,DEL-0078,EST-0078,13,minutes,initial,2026-12-08T10:12:00,2026-12-08T10:14:00,messages_batch_01.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0083,DEL-0079,EST-0079,21,minutes,initial,2026-12-07T18:49:00,2026-12-07T18:49:00,messages_batch_01.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0084,DEL-0080,EST-0080,21,minutes,initial,2026-12-11T13:39:00,2026-12-11T13:40:00,messages_batch_01.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0085,DEL-0081,EST-0081,11,minutes,initial,2026-12-14T11:21:00,2026-12-14T11:21:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0086,DEL-0082,EST-0082,14,minutes,initial,2026-12-19T10:13:00,2026-12-19T10:14:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0087,DEL-0083,EST-0083,21,minutes,initial,2026-12-20T12:30:00,2026-12-20T12:32:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0088,DEL-0084,EST-0084,16,minutes,initial,2026-12-15T12:56:00,2026-12-15T12:58:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0089,DEL-0085,EST-0085,26,minutes,initial,2026-12-14T17:22:00,2026-12-14T17:22:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0090,DEL-0086,EST-0086,15,minutes,initial,2026-12-17T12:31:00,2026-12-17T12:31:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0091,DEL-0087,EST-0087,24,minutes,initial,2026-12-18T18:41:00,2026-12-18T18:43:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0092,DEL-0088,EST-0088,20,minutes,initial,2026-12-18T11:27:00,2026-12-18T11:29:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0093,DEL-0089,EST-0089,18,minutes,initial,2026-12-08T18:39:00,2026-12-08T18:39:00,messages_batch_01.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0094,DEL-0090,EST-0090,11,minutes,initial,2026-12-18T15:30:00,2026-12-18T15:31:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0095,DEL-0091,EST-0091,14,minutes,initial,2026-12-19T14:40:00,2026-12-19T14:40:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0096,DEL-0092,EST-0092,14,minutes,initial,2026-12-16T17:47:00,2026-12-16T17:47:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0097,DEL-0093,EST-0093,15,minutes,initial,2026-12-19T12:30:00,2026-12-19T12:30:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0098,DEL-0094,EST-0094,26,minutes,initial,2026-12-08T19:25:00,2026-12-08T19:27:00,messages_batch_01.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0099,DEL-0095,EST-0095,11,minutes,initial,2026-12-18T16:43:00,2026-12-18T16:45:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0100,DEL-0096,EST-0096,28,minutes,initial,2026-12-20T19:41:00,2026-12-20T19:42:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0101,DEL-0097,EST-0097,16,minutes,initial,2026-12-08T19:07:00,2026-12-08T19:07:00,messages_batch_01.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0102,DEL-0098,EST-0098,23,minutes,initial,2026-12-19T09:19:00,2026-12-19T09:20:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0103,DEL-0099,EST-0099,25,minutes,initial,2026-12-09T18:35:00,2026-12-09T18:37:00,messages_batch_01.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0104,DEL-0100,EST-0100,14,minutes,initial,2026-12-14T18:29:00,2026-12-14T18:30:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0105,DEL-0101,EST-0101,22,minutes,initial,2026-12-16T18:07:00,2026-12-16T18:08:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0106,DEL-0102,EST-0102,18,minutes,initial,2026-12-13T17:44:00,2026-12-13T17:44:00,messages_batch_01.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0107,DEL-0103,EST-0103,25,minutes,initial,2026-12-20T18:55:00,2026-12-20T18:56:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0108,DEL-0104,EST-0104,29,minutes,initial,2026-12-10T18:54:00,2026-12-10T18:55:00,messages_batch_01.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0109,DEL-0105,EST-0105,18,minutes,initial,2026-12-09T12:38:00,2026-12-09T12:40:00,messages_batch_01.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0110,DEL-0106,EST-0106,13,minutes,initial,2026-12-19T10:45:00,2026-12-19T10:47:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0111,DEL-0107,EST-0107,11,minutes,initial,2026-12-13T10:02:00,2026-12-13T10:04:00,messages_batch_01.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0112,DEL-0108,EST-0108,10,minutes,initial,2026-12-13T09:29:00,2026-12-13T09:31:00,messages_batch_01.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0113,DEL-0109,EST-0109,20,minutes,initial,2026-12-20T12:17:00,2026-12-20T12:17:00,messages_batch_02.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0114,DEL-0110,EST-0110,15,minutes,initial,2026-12-08T12:18:00,2026-12-08T12:19:00,messages_batch_01.csv,SYNTHETIC_RANDOM: Pickup-time ETA quote.
+ER-0115,DEL-0009,EST-0009,13,minutes,initial,2026-12-08T16:10:00,2026-12-08T16:11:00,messages_batch_01.csv,FIXED_SCENARIO: Repeat trip message 1.

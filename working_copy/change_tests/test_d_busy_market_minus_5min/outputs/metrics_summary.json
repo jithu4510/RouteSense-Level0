@@ -1,0 +1,826 @@
+{
+  "data_origin": "synthetic",
+  "random_seed": 42,
+  "threshold_min": 5.0,
+  "well_after_pickup_min": 5,
+  "raw_delivery_rows": 110,
+  "raw_estimate_rows": 114,
+  "unique_delivery_ids": 110,
+  "delivery_row_status_counts": {
+    "VALID": 98,
+    "CONFIRMED_ERROR": 4,
+    "UNCERTAIN": 8
+  },
+  "estimate_row_status_counts": {
+    "VALID": 102,
+    "CONFIRMED_ERROR": 5,
+    "UNCERTAIN": 7
+  },
+  "delivery_case_groups": {
+    "cancelled_valid": 5,
+    "completed_valid": 88,
+    "confirmed_error": 4,
+    "unfinished_valid": 5,
+    "unresolved": 8
+  },
+  "estimate_case_groups": {
+    "conflicting_duplicate_id": 2,
+    "eta_timing_uncertain": 3,
+    "exact_reupload": 1,
+    "initial_valid": 101,
+    "missing_or_invalid_estimate": 1,
+    "multiple_initial_etas": 2,
+    "timestamp_error": 3,
+    "update_revision": 1
+  },
+  "primary_metrics_with_long_trip": {
+    "n": 88,
+    "mean_signed_error_min": 3.1136,
+    "mae_min": 6.0909,
+    "std_signed_error_min": 9.4813,
+    "median_error_min": 2.0,
+    "min_error_min": -14.0,
+    "max_error_min": 55.0,
+    "pct_within_5_min": 61.36,
+    "within_5_count": 54,
+    "early_count": 30,
+    "on_time_count": 7,
+    "late_count": 51
+  },
+  "sensitivity_metrics_without_long_trip": {
+    "n": 87,
+    "mean_signed_error_min": 2.5172,
+    "mae_min": 5.5287,
+    "std_signed_error_min": 7.6991,
+    "median_error_min": 2.0,
+    "min_error_min": -14.0,
+    "max_error_min": 35.0,
+    "pct_within_5_min": 62.07,
+    "within_5_count": 54,
+    "early_count": 30,
+    "on_time_count": 7,
+    "late_count": 50
+  },
+  "long_trip_row": {
+    "delivery_id": "DEL-0011",
+    "quoted_first_estimate_min": 22.0,
+    "actual_duration_min": 77.0,
+    "error_min": 55.0,
+    "area": "Busy Market",
+    "delivery_method": "scooter",
+    "is_peak": "True"
+  },
+  "by_area": {
+    "College Area": {
+      "n": 39,
+      "mean_signed_error_min": 3.4103,
+      "mae_min": 4.8974,
+      "std_signed_error_min": 6.8622,
+      "median_error_min": 3.0,
+      "min_error_min": -7.0,
+      "max_error_min": 27.0,
+      "pct_within_5_min": 79.49,
+      "within_5_count": 31,
+      "early_count": 9,
+      "on_time_count": 3,
+      "late_count": 27
+    },
+    "Busy Market": {
+      "n": 49,
+      "mean_signed_error_min": 2.8776,
+      "mae_min": 7.0408,
+      "std_signed_error_min": 11.2039,
+      "median_error_min": 0.0,
+      "min_error_min": -14.0,
+      "max_error_min": 55.0,
+      "pct_within_5_min": 46.94,
+      "within_5_count": 23,
+      "early_count": 21,
+      "on_time_count": 4,
+      "late_count": 24
+    }
+  },
+  "by_area_without_long_trip": {
+    "College Area": {
+      "n": 39,
+      "mean_signed_error_min": 3.4103,
+      "mae_min": 4.8974,
+      "std_signed_error_min": 6.8622,
+      "median_error_min": 3.0,
+      "min_error_min": -7.0,
+      "max_error_min": 27.0,
+      "pct_within_5_min": 79.49,
+      "within_5_count": 31,
+      "early_count": 9,
+      "on_time_count": 3,
+      "late_count": 27
+    },
+    "Busy Market": {
+      "n": 48,
+      "mean_signed_error_min": 1.7917,
+      "mae_min": 6.0417,
+      "std_signed_error_min": 8.318,
+      "median_error_min": 0.0,
+      "min_error_min": -14.0,
+      "max_error_min": 35.0,
+      "pct_within_5_min": 47.92,
+      "within_5_count": 23,
+      "early_count": 21,
+      "on_time_count": 4,
+      "late_count": 23
+    }
+  },
+  "by_peak": {
+    "Peak": {
+      "n": 47,
+      "mean_signed_error_min": 3.9574,
+      "mae_min": 6.8511,
+      "std_signed_error_min": 10.8226,
+      "median_error_min": 2.0,
+      "min_error_min": -9.0,
+      "max_error_min": 55.0,
+      "pct_within_5_min": 51.06,
+      "within_5_count": 24,
+      "early_count": 15,
+      "on_time_count": 6,
+      "late_count": 26
+    },
+    "Off-peak": {
+      "n": 41,
+      "mean_signed_error_min": 2.1463,
+      "mae_min": 5.2195,
+      "std_signed_error_min": 7.683,
+      "median_error_min": 2.0,
+      "min_error_min": -14.0,
+      "max_error_min": 35.0,
+      "pct_within_5_min": 73.17,
+      "within_5_count": 30,
+      "early_count": 15,
+      "on_time_count": 1,
+      "late_count": 25
+    }
+  },
+  "by_peak_without_long_trip": {
+    "Peak": {
+      "n": 46,
+      "mean_signed_error_min": 2.8478,
+      "mae_min": 5.8043,
+      "std_signed_error_min": 7.7831,
+      "median_error_min": 2.0,
+      "min_error_min": -9.0,
+      "max_error_min": 27.0,
+      "pct_within_5_min": 52.17,
+      "within_5_count": 24,
+      "early_count": 15,
+      "on_time_count": 6,
+      "late_count": 25
+    },
+    "Off-peak": {
+      "n": 41,
+      "mean_signed_error_min": 2.1463,
+      "mae_min": 5.2195,
+      "std_signed_error_min": 7.683,
+      "median_error_min": 2.0,
+      "min_error_min": -14.0,
+      "max_error_min": 35.0,
+      "pct_within_5_min": 73.17,
+      "within_5_count": 30,
+      "early_count": 15,
+      "on_time_count": 1,
+      "late_count": 25
+    }
+  },
+  "by_method": {
+    "bicycle": {
+      "n": 40,
+      "mean_signed_error_min": 2.5,
+      "mae_min": 6.0,
+      "std_signed_error_min": 7.9421,
+      "median_error_min": 2.0,
+      "min_error_min": -9.0,
+      "max_error_min": 27.0,
+      "pct_within_5_min": 52.5,
+      "within_5_count": 21,
+      "early_count": 15,
+      "on_time_count": 3,
+      "late_count": 22
+    },
+    "scooter": {
+      "n": 48,
+      "mean_signed_error_min": 3.625,
+      "mae_min": 6.1667,
+      "std_signed_error_min": 10.6524,
+      "median_error_min": 2.0,
+      "min_error_min": -14.0,
+      "max_error_min": 55.0,
+      "pct_within_5_min": 68.75,
+      "within_5_count": 33,
+      "early_count": 15,
+      "on_time_count": 4,
+      "late_count": 29
+    }
+  },
+  "by_area_peak": {
+    "College Area | Off-peak": {
+      "n": 21,
+      "mean_signed_error_min": 2.3333,
+      "mae_min": 4.0476,
+      "std_signed_error_min": 4.6833,
+      "median_error_min": 3.0,
+      "min_error_min": -5.0,
+      "max_error_min": 16.0,
+      "pct_within_5_min": 85.71,
+      "within_5_count": 18,
+      "early_count": 5,
+      "on_time_count": 1,
+      "late_count": 15,
+      "expected_model_offset_min": 1.575
+    },
+    "College Area | Peak": {
+      "n": 18,
+      "mean_signed_error_min": 4.6667,
+      "mae_min": 5.8889,
+      "std_signed_error_min": 8.738,
+      "median_error_min": 3.0,
+      "min_error_min": -7.0,
+      "max_error_min": 27.0,
+      "pct_within_5_min": 72.22,
+      "within_5_count": 13,
+      "early_count": 4,
+      "on_time_count": 2,
+      "late_count": 12,
+      "expected_model_offset_min": 4.4
+    },
+    "Busy Market | Off-peak": {
+      "n": 20,
+      "mean_signed_error_min": 1.95,
+      "mae_min": 6.45,
+      "std_signed_error_min": 10.055,
+      "median_error_min": 0.0,
+      "min_error_min": -14.0,
+      "max_error_min": 35.0,
+      "pct_within_5_min": 60.0,
+      "within_5_count": 12,
+      "early_count": 10,
+      "on_time_count": 0,
+      "late_count": 10,
+      "expected_model_offset_min": 3.675
+    },
+    "Busy Market | Peak": {
+      "n": 29,
+      "mean_signed_error_min": 3.5172,
+      "mae_min": 7.4483,
+      "std_signed_error_min": 12.0642,
+      "median_error_min": 0.0,
+      "min_error_min": -9.0,
+      "max_error_min": 55.0,
+      "pct_within_5_min": 37.93,
+      "within_5_count": 11,
+      "early_count": 11,
+      "on_time_count": 4,
+      "late_count": 14,
+      "expected_model_offset_min": 6.5
+    }
+  },
+  "random_only_metrics": {
+    "n": 78,
+    "mean_signed_error_min": 2.7051,
+    "mae_min": 5.8077,
+    "std_signed_error_min": 8.0132,
+    "median_error_min": 2.0,
+    "min_error_min": -14.0,
+    "max_error_min": 35.0,
+    "pct_within_5_min": 60.26,
+    "within_5_count": 47,
+    "early_count": 27,
+    "on_time_count": 6,
+    "late_count": 45
+  },
+  "random_by_area_peak": {
+    "College Area | Off-peak": {
+      "n": 15,
+      "mean_signed_error_min": 2.6,
+      "mae_min": 4.7333,
+      "std_signed_error_min": 5.3692,
+      "median_error_min": 3.0,
+      "min_error_min": -5.0,
+      "max_error_min": 16.0,
+      "pct_within_5_min": 80.0,
+      "within_5_count": 12,
+      "early_count": 4,
+      "on_time_count": 0,
+      "late_count": 11,
+      "expected_model_offset_min": 1.575
+    },
+    "College Area | Peak": {
+      "n": 18,
+      "mean_signed_error_min": 4.6667,
+      "mae_min": 5.8889,
+      "std_signed_error_min": 8.738,
+      "median_error_min": 3.0,
+      "min_error_min": -7.0,
+      "max_error_min": 27.0,
+      "pct_within_5_min": 72.22,
+      "within_5_count": 13,
+      "early_count": 4,
+      "on_time_count": 2,
+      "late_count": 12,
+      "expected_model_offset_min": 4.4
+    },
+    "Busy Market | Off-peak": {
+      "n": 19,
+      "mean_signed_error_min": 2.1053,
+      "mae_min": 6.7368,
+      "std_signed_error_min": 10.3058,
+      "median_error_min": 1.0,
+      "min_error_min": -14.0,
+      "max_error_min": 35.0,
+      "pct_within_5_min": 57.89,
+      "within_5_count": 11,
+      "early_count": 9,
+      "on_time_count": 0,
+      "late_count": 10,
+      "expected_model_offset_min": 3.675
+    },
+    "Busy Market | Peak": {
+      "n": 26,
+      "mean_signed_error_min": 1.8462,
+      "mae_min": 5.6923,
+      "std_signed_error_min": 7.0296,
+      "median_error_min": 0.0,
+      "min_error_min": -9.0,
+      "max_error_min": 19.0,
+      "pct_within_5_min": 42.31,
+      "within_5_count": 11,
+      "early_count": 10,
+      "on_time_count": 4,
+      "late_count": 12,
+      "expected_model_offset_min": 6.5
+    }
+  },
+  "random_weighted_expected_offset": {
+    "overall": 4.38,
+    "College Area": 3.116,
+    "Busy Market": 5.307,
+    "Peak": 5.641,
+    "Off-peak": 2.749
+  },
+  "excluded_deliveries": [
+    {
+      "delivery_id": "DEL-0005",
+      "raw_row_id": "DR-0005",
+      "delivery_status": "completed",
+      "row_status": "CONFIRMED_ERROR",
+      "case_group": "confirmed_error",
+      "status_reason": "arrival_at (2026-12-11T15:12:00) earlier than pickup_at (2026-12-11T15:30:00) with full date-times; Linked ETA ER-0006: ETA made_at (2026-12-11T15:30:00) is after arrival_at (2026-12-11T15:12:00)"
+    },
+    {
+      "delivery_id": "DEL-0012",
+      "raw_row_id": "DR-0012",
+      "delivery_status": "completed",
+      "row_status": "UNCERTAIN",
+      "case_group": "unresolved",
+      "status_reason": "Missing arrival_at on completed trip; follow-up FU-002 left case unresolved"
+    },
+    {
+      "delivery_id": "DEL-0013",
+      "raw_row_id": "DR-0013",
+      "delivery_status": "completed",
+      "row_status": "UNCERTAIN",
+      "case_group": "unresolved",
+      "status_reason": "Linked ETA ER-0015: missing estimate_value or estimate_unit"
+    },
+    {
+      "delivery_id": "DEL-0014",
+      "raw_row_id": "DR-0014",
+      "delivery_status": "unfinished",
+      "row_status": "UNCERTAIN",
+      "case_group": "unresolved",
+      "status_reason": "Contradiction: delivery_status is 'unfinished' but arrival_at (2026-12-15T11:41:00) is recorded"
+    },
+    {
+      "delivery_id": "DEL-0015",
+      "raw_row_id": "DR-0015",
+      "delivery_status": "completed",
+      "row_status": "UNCERTAIN",
+      "case_group": "unresolved",
+      "status_reason": "Linked ETA ER-0017: First ETA made_at (2026-12-15T15:54:00) before pickup_at (2026-12-15T16:00:00)"
+    },
+    {
+      "delivery_id": "DEL-0016",
+      "raw_row_id": "DR-0016",
+      "delivery_status": "completed",
+      "row_status": "UNCERTAIN",
+      "case_group": "unresolved",
+      "status_reason": "Linked ETA ER-0018: First ETA made_at (2026-12-16T12:29:00) well after pickup_at (9 min > 5 min threshold)"
+    },
+    {
+      "delivery_id": "DEL-0017",
+      "raw_row_id": "DR-0017",
+      "delivery_status": "completed",
+      "row_status": "CONFIRMED_ERROR",
+      "case_group": "confirmed_error",
+      "status_reason": "Linked ETA ER-0019: ETA made_at (2026-12-16T15:26:00) is after arrival_at (2026-12-16T15:23:00); First ETA made_at (2026-12-16T15:26:00) well after pickup_at (16 min > 5 min threshold)"
+    },
+    {
+      "delivery_id": "DEL-0018",
+      "raw_row_id": "DR-0018",
+      "delivery_status": "completed",
+      "row_status": "CONFIRMED_ERROR",
+      "case_group": "confirmed_error",
+      "status_reason": "Linked ETA ER-0020: recorded_at (2026-12-17T09:38:00) earlier than made_at (2026-12-17T09:41:00)"
+    },
+    {
+      "delivery_id": "DEL-0019",
+      "raw_row_id": "DR-0019",
+      "delivery_status": "completed",
+      "row_status": "UNCERTAIN",
+      "case_group": "unresolved",
+      "status_reason": "Linked ETA ER-0021: Multiple 'initial' ETAs with different estimate_id (EST-0019A, EST-0019B) for DEL-0019; Linked ETA ER-0022: Multiple 'initial' ETAs with different estimate_id (EST-0019A, EST-0019B) for DEL-0019"
+    },
+    {
+      "delivery_id": "DEL-0020",
+      "raw_row_id": "DR-0020",
+      "delivery_status": "completed",
+      "row_status": "UNCERTAIN",
+      "case_group": "unresolved",
+      "status_reason": "Linked ETA ER-0023: Conflicting duplicate estimate_id EST-0020 (differs on: estimate_value, recorded_at, raw_note); Linked ETA ER-0024: Conflicting duplicate estimate_id EST-0020 (differs on: estimate_value, recorded_at, raw_note)"
+    },
+    {
+      "delivery_id": "DEL-0021",
+      "raw_row_id": "DR-0021",
+      "delivery_status": "cancelled",
+      "row_status": "CONFIRMED_ERROR",
+      "case_group": "confirmed_error",
+      "status_reason": "Linked ETA ER-0025: recorded_at (2026-12-18T14:19:00) earlier than made_at (2026-12-18T14:21:00)"
+    },
+    {
+      "delivery_id": "DEL-0022",
+      "raw_row_id": "DR-0022",
+      "delivery_status": "unfinished",
+      "row_status": "VALID",
+      "case_group": "unfinished_valid",
+      "status_reason": "Valid in-transit delivery (checks passed; blank arrival_at expected)"
+    },
+    {
+      "delivery_id": "DEL-0023",
+      "raw_row_id": "DR-0023",
+      "delivery_status": "unfinished",
+      "row_status": "VALID",
+      "case_group": "unfinished_valid",
+      "status_reason": "Valid in-transit delivery (checks passed; blank arrival_at expected)"
+    },
+    {
+      "delivery_id": "DEL-0024",
+      "raw_row_id": "DR-0024",
+      "delivery_status": "unfinished",
+      "row_status": "VALID",
+      "case_group": "unfinished_valid",
+      "status_reason": "Valid in-transit delivery (checks passed; blank arrival_at expected)"
+    },
+    {
+      "delivery_id": "DEL-0025",
+      "raw_row_id": "DR-0025",
+      "delivery_status": "unfinished",
+      "row_status": "VALID",
+      "case_group": "unfinished_valid",
+      "status_reason": "Valid in-transit delivery (checks passed; blank arrival_at expected)"
+    },
+    {
+      "delivery_id": "DEL-0026",
+      "raw_row_id": "DR-0026",
+      "delivery_status": "unfinished",
+      "row_status": "VALID",
+      "case_group": "unfinished_valid",
+      "status_reason": "Valid in-transit delivery (checks passed; blank arrival_at expected)"
+    },
+    {
+      "delivery_id": "DEL-0027",
+      "raw_row_id": "DR-0027",
+      "delivery_status": "cancelled",
+      "row_status": "VALID",
+      "case_group": "cancelled_valid",
+      "status_reason": "Valid cancelled delivery (checks passed; blank arrival_at expected)"
+    },
+    {
+      "delivery_id": "DEL-0028",
+      "raw_row_id": "DR-0028",
+      "delivery_status": "cancelled",
+      "row_status": "VALID",
+      "case_group": "cancelled_valid",
+      "status_reason": "Valid cancelled delivery (checks passed; blank arrival_at expected)"
+    },
+    {
+      "delivery_id": "DEL-0029",
+      "raw_row_id": "DR-0029",
+      "delivery_status": "cancelled",
+      "row_status": "VALID",
+      "case_group": "cancelled_valid",
+      "status_reason": "Valid cancelled delivery (checks passed; blank arrival_at expected)"
+    },
+    {
+      "delivery_id": "DEL-0030",
+      "raw_row_id": "DR-0030",
+      "delivery_status": "cancelled",
+      "row_status": "VALID",
+      "case_group": "cancelled_valid",
+      "status_reason": "Valid cancelled delivery (checks passed; blank arrival_at expected)"
+    },
+    {
+      "delivery_id": "DEL-0031",
+      "raw_row_id": "DR-0031",
+      "delivery_status": "cancelled",
+      "row_status": "VALID",
+      "case_group": "cancelled_valid",
+      "status_reason": "Valid cancelled delivery (checks passed; blank arrival_at expected)"
+    },
+    {
+      "delivery_id": "DEL-0032",
+      "raw_row_id": "DR-0032",
+      "delivery_status": "completed",
+      "row_status": "UNCERTAIN",
+      "case_group": "unresolved",
+      "status_reason": "Missing or invalid pickup_at timestamp"
+    }
+  ],
+  "excluded_estimate_rows": [
+    {
+      "raw_row_id": "ER-0004",
+      "delivery_id": "DEL-0003",
+      "estimate_id": "EST-0003B",
+      "estimate_type": "update",
+      "row_status": "VALID",
+      "case_group": "update_revision",
+      "status_reason": "Valid mid-trip ETA update; kept for timeline/audit, never replaces first estimate"
+    },
+    {
+      "raw_row_id": "ER-0006",
+      "delivery_id": "DEL-0005",
+      "estimate_id": "EST-0005",
+      "estimate_type": "initial",
+      "row_status": "CONFIRMED_ERROR",
+      "case_group": "timestamp_error",
+      "status_reason": "ETA made_at (2026-12-11T15:30:00) is after arrival_at (2026-12-11T15:12:00)"
+    },
+    {
+      "raw_row_id": "ER-0010",
+      "delivery_id": "DEL-0008",
+      "estimate_id": "EST-0008",
+      "estimate_type": "initial",
+      "row_status": "CONFIRMED_ERROR",
+      "case_group": "exact_reupload",
+      "status_reason": "Exact re-upload of ER-0009 (every field except raw_row_id matches)"
+    },
+    {
+      "raw_row_id": "ER-0014",
+      "delivery_id": "DEL-0012",
+      "estimate_id": "EST-0012",
+      "estimate_type": "initial",
+      "row_status": "VALID",
+      "case_group": "initial_valid",
+      "status_reason": "Valid initial pickup-time ETA"
+    },
+    {
+      "raw_row_id": "ER-0015",
+      "delivery_id": "DEL-0013",
+      "estimate_id": "EST-0013",
+      "estimate_type": "initial",
+      "row_status": "UNCERTAIN",
+      "case_group": "missing_or_invalid_estimate",
+      "status_reason": "missing estimate_value or estimate_unit"
+    },
+    {
+      "raw_row_id": "ER-0016",
+      "delivery_id": "DEL-0014",
+      "estimate_id": "EST-0014",
+      "estimate_type": "initial",
+      "row_status": "VALID",
+      "case_group": "initial_valid",
+      "status_reason": "Valid initial pickup-time ETA"
+    },
+    {
+      "raw_row_id": "ER-0017",
+      "delivery_id": "DEL-0015",
+      "estimate_id": "EST-0015",
+      "estimate_type": "initial",
+      "row_status": "UNCERTAIN",
+      "case_group": "eta_timing_uncertain",
+      "status_reason": "First ETA made_at (2026-12-15T15:54:00) before pickup_at (2026-12-15T16:00:00)"
+    },
+    {
+      "raw_row_id": "ER-0018",
+      "delivery_id": "DEL-0016",
+      "estimate_id": "EST-0016",
+      "estimate_type": "initial",
+      "row_status": "UNCERTAIN",
+      "case_group": "eta_timing_uncertain",
+      "status_reason": "First ETA made_at (2026-12-16T12:29:00) well after pickup_at (9 min > 5 min threshold)"
+    },
+    {
+      "raw_row_id": "ER-0019",
+      "delivery_id": "DEL-0017",
+      "estimate_id": "EST-0017",
+      "estimate_type": "initial",
+      "row_status": "CONFIRMED_ERROR",
+      "case_group": "eta_timing_uncertain",
+      "status_reason": "ETA made_at (2026-12-16T15:26:00) is after arrival_at (2026-12-16T15:23:00); First ETA made_at (2026-12-16T15:26:00) well after pickup_at (16 min > 5 min threshold)"
+    },
+    {
+      "raw_row_id": "ER-0020",
+      "delivery_id": "DEL-0018",
+      "estimate_id": "EST-0018",
+      "estimate_type": "initial",
+      "row_status": "CONFIRMED_ERROR",
+      "case_group": "timestamp_error",
+      "status_reason": "recorded_at (2026-12-17T09:38:00) earlier than made_at (2026-12-17T09:41:00)"
+    },
+    {
+      "raw_row_id": "ER-0021",
+      "delivery_id": "DEL-0019",
+      "estimate_id": "EST-0019A",
+      "estimate_type": "initial",
+      "row_status": "UNCERTAIN",
+      "case_group": "multiple_initial_etas",
+      "status_reason": "Multiple 'initial' ETAs with different estimate_id (EST-0019A, EST-0019B) for DEL-0019"
+    },
+    {
+      "raw_row_id": "ER-0022",
+      "delivery_id": "DEL-0019",
+      "estimate_id": "EST-0019B",
+      "estimate_type": "initial",
+      "row_status": "UNCERTAIN",
+      "case_group": "multiple_initial_etas",
+      "status_reason": "Multiple 'initial' ETAs with different estimate_id (EST-0019A, EST-0019B) for DEL-0019"
+    },
+    {
+      "raw_row_id": "ER-0023",
+      "delivery_id": "DEL-0020",
+      "estimate_id": "EST-0020",
+      "estimate_type": "initial",
+      "row_status": "UNCERTAIN",
+      "case_group": "conflicting_duplicate_id",
+      "status_reason": "Conflicting duplicate estimate_id EST-0020 (differs on: estimate_value, recorded_at, raw_note)"
+    },
+    {
+      "raw_row_id": "ER-0024",
+      "delivery_id": "DEL-0020",
+      "estimate_id": "EST-0020",
+      "estimate_type": "initial",
+      "row_status": "UNCERTAIN",
+      "case_group": "conflicting_duplicate_id",
+      "status_reason": "Conflicting duplicate estimate_id EST-0020 (differs on: estimate_value, recorded_at, raw_note)"
+    },
+    {
+      "raw_row_id": "ER-0025",
+      "delivery_id": "DEL-0021",
+      "estimate_id": "EST-0021",
+      "estimate_type": "initial",
+      "row_status": "CONFIRMED_ERROR",
+      "case_group": "timestamp_error",
+      "status_reason": "recorded_at (2026-12-18T14:19:00) earlier than made_at (2026-12-18T14:21:00)"
+    },
+    {
+      "raw_row_id": "ER-0026",
+      "delivery_id": "DEL-0022",
+      "estimate_id": "EST-0022",
+      "estimate_type": "initial",
+      "row_status": "VALID",
+      "case_group": "initial_valid",
+      "status_reason": "Valid initial pickup-time ETA"
+    },
+    {
+      "raw_row_id": "ER-0027",
+      "delivery_id": "DEL-0023",
+      "estimate_id": "EST-0023",
+      "estimate_type": "initial",
+      "row_status": "VALID",
+      "case_group": "initial_valid",
+      "status_reason": "Valid initial pickup-time ETA"
+    },
+    {
+      "raw_row_id": "ER-0028",
+      "delivery_id": "DEL-0024",
+      "estimate_id": "EST-0024",
+      "estimate_type": "initial",
+      "row_status": "VALID",
+      "case_group": "initial_valid",
+      "status_reason": "Valid initial pickup-time ETA"
+    },
+    {
+      "raw_row_id": "ER-0029",
+      "delivery_id": "DEL-0025",
+      "estimate_id": "EST-0025",
+      "estimate_type": "initial",
+      "row_status": "VALID",
+      "case_group": "initial_valid",
+      "status_reason": "Valid initial pickup-time ETA"
+    },
+    {
+      "raw_row_id": "ER-0030",
+      "delivery_id": "DEL-0026",
+      "estimate_id": "EST-0026",
+      "estimate_type": "initial",
+      "row_status": "VALID",
+      "case_group": "initial_valid",
+      "status_reason": "Valid initial pickup-time ETA"
+    },
+    {
+      "raw_row_id": "ER-0031",
+      "delivery_id": "DEL-0027",
+      "estimate_id": "EST-0027",
+      "estimate_type": "initial",
+      "row_status": "VALID",
+      "case_group": "initial_valid",
+      "status_reason": "Valid initial pickup-time ETA"
+    },
+    {
+      "raw_row_id": "ER-0032",
+      "delivery_id": "DEL-0028",
+      "estimate_id": "EST-0028",
+      "estimate_type": "initial",
+      "row_status": "VALID",
+      "case_group": "initial_valid",
+      "status_reason": "Valid initial pickup-time ETA"
+    },
+    {
+      "raw_row_id": "ER-0033",
+      "delivery_id": "DEL-0029",
+      "estimate_id": "EST-0029",
+      "estimate_type": "initial",
+      "row_status": "VALID",
+      "case_group": "initial_valid",
+      "status_reason": "Valid initial pickup-time ETA"
+    },
+    {
+      "raw_row_id": "ER-0034",
+      "delivery_id": "DEL-0030",
+      "estimate_id": "EST-0030",
+      "estimate_type": "initial",
+      "row_status": "VALID",
+      "case_group": "initial_valid",
+      "status_reason": "Valid initial pickup-time ETA"
+    },
+    {
+      "raw_row_id": "ER-0035",
+      "delivery_id": "DEL-0031",
+      "estimate_id": "EST-0031",
+      "estimate_type": "initial",
+      "row_status": "VALID",
+      "case_group": "initial_valid",
+      "status_reason": "Valid initial pickup-time ETA"
+    },
+    {
+      "raw_row_id": "ER-0036",
+      "delivery_id": "DEL-0032",
+      "estimate_id": "EST-0032",
+      "estimate_type": "initial",
+      "row_status": "VALID",
+      "case_group": "initial_valid",
+      "status_reason": "Valid initial pickup-time ETA"
+    }
+  ],
+  "updated_delivery_timeline": [
+    {
+      "timestamp": "2026-12-10T17:02:00",
+      "event": "Customer places order",
+      "source_id": "DR-0003",
+      "what_asha_knew": "Order placed; ETA clock has NOT started yet."
+    },
+    {
+      "timestamp": "2026-12-10T17:15:00",
+      "event": "Rider picks up parcel",
+      "source_id": "DR-0003",
+      "what_asha_knew": "Journey begins; pickup inputs known (4.0 km, scooter 20 km/h, handover 4 min, peak +6 min -> 22 min)."
+    },
+    {
+      "timestamp": "2026-12-10T17:15:00",
+      "event": "ETA created (initial): 22 minutes",
+      "source_id": "ER-0003/EST-0003A",
+      "what_asha_knew": "First estimate sent to customer (governs L0 accuracy check)."
+    },
+    {
+      "timestamp": "2026-12-10T17:16:00",
+      "event": "ETA logged in system (initial)",
+      "source_id": "ER-0003/EST-0003A",
+      "what_asha_knew": "Message entered dispatch records (22 minutes)."
+    },
+    {
+      "timestamp": "2026-12-10T17:27:00",
+      "event": "ETA created (update): 31 minutes",
+      "source_id": "ER-0004/EST-0003B",
+      "what_asha_knew": "Revised estimate created mid-trip after congestion; kept for audit only."
+    },
+    {
+      "timestamp": "2026-12-10T17:28:00",
+      "event": "ETA logged in system (update)",
+      "source_id": "ER-0004/EST-0003B",
+      "what_asha_knew": "Message entered dispatch records (31 minutes)."
+    },
+    {
+      "timestamp": "2026-12-10T17:43:00",
+      "event": "Parcel delivered (arrival)",
+      "source_id": "DR-0003",
+      "what_asha_knew": "Actual duration = 33 min. Error vs first ETA (22 min) = +11 min; update (31 min) never replaces first ETA."
+    }
+  ]
+}

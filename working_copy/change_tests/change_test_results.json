@@ -1,0 +1,716 @@
+{
+  "baseline": {
+    "raw_delivery_rows": 110,
+    "raw_estimate_rows": 114,
+    "primary": {
+      "n": 88,
+      "mean_signed_error_min": 5.8977,
+      "mae_min": 7.1477,
+      "std_signed_error_min": 9.7368,
+      "median_error_min": 4.0,
+      "min_error_min": -9.0,
+      "max_error_min": 60.0,
+      "pct_within_5_min": 62.5,
+      "within_5_count": 55,
+      "early_count": 18,
+      "on_time_count": 5,
+      "late_count": 65
+    },
+    "sensitivity_no_long": {
+      "n": 87,
+      "mean_signed_error_min": 5.2759,
+      "mae_min": 6.5402,
+      "std_signed_error_min": 7.841,
+      "median_error_min": 4.0,
+      "min_error_min": -9.0,
+      "max_error_min": 40.0,
+      "pct_within_5_min": 63.22,
+      "within_5_count": 55,
+      "early_count": 18,
+      "on_time_count": 5,
+      "late_count": 64
+    },
+    "College Area": {
+      "n": 39,
+      "mean_signed_error_min": 3.4103,
+      "mae_min": 4.8974,
+      "std_signed_error_min": 6.8622,
+      "median_error_min": 3.0,
+      "min_error_min": -7.0,
+      "max_error_min": 27.0,
+      "pct_within_5_min": 79.49,
+      "within_5_count": 31,
+      "early_count": 9,
+      "on_time_count": 3,
+      "late_count": 27
+    },
+    "Busy Market": {
+      "n": 49,
+      "mean_signed_error_min": 7.8776,
+      "mae_min": 8.9388,
+      "std_signed_error_min": 11.2039,
+      "median_error_min": 5.0,
+      "min_error_min": -9.0,
+      "max_error_min": 60.0,
+      "pct_within_5_min": 48.98,
+      "within_5_count": 24,
+      "early_count": 9,
+      "on_time_count": 2,
+      "late_count": 38
+    },
+    "Peak": {
+      "n": 47,
+      "mean_signed_error_min": 7.0426,
+      "mae_min": 8.0638,
+      "std_signed_error_min": 10.9722,
+      "median_error_min": 4.0,
+      "min_error_min": -7.0,
+      "max_error_min": 60.0,
+      "pct_within_5_min": 59.57,
+      "within_5_count": 28,
+      "early_count": 10,
+      "on_time_count": 4,
+      "late_count": 33
+    },
+    "Off-peak": {
+      "n": 41,
+      "mean_signed_error_min": 4.5854,
+      "mae_min": 6.0976,
+      "std_signed_error_min": 8.028,
+      "median_error_min": 3.0,
+      "min_error_min": -9.0,
+      "max_error_min": 40.0,
+      "pct_within_5_min": 65.85,
+      "within_5_count": 27,
+      "early_count": 8,
+      "on_time_count": 1,
+      "late_count": 32
+    },
+    "delivery_case_groups": {
+      "cancelled_valid": 5,
+      "completed_valid": 88,
+      "confirmed_error": 4,
+      "unfinished_valid": 5,
+      "unresolved": 8
+    },
+    "estimate_case_groups": {
+      "conflicting_duplicate_id": 2,
+      "eta_timing_uncertain": 3,
+      "exact_reupload": 1,
+      "initial_valid": 101,
+      "missing_or_invalid_estimate": 1,
+      "multiple_initial_etas": 2,
+      "timestamp_error": 3,
+      "update_revision": 1
+    }
+  },
+  "tests": {
+    "a": {
+      "description": "DEL-0001 (EST-0001): estimate_value 20 -> 15 min, arrival fixed at 2026-12-08T14:25:00",
+      "DEL-0001": {
+        "quoted_first_estimate_min": "15",
+        "actual_duration_min": "25",
+        "error_min": "10",
+        "within_5_min": "False"
+      },
+      "after": {
+        "raw_delivery_rows": 110,
+        "raw_estimate_rows": 114,
+        "primary": {
+          "n": 88,
+          "mean_signed_error_min": 5.9545,
+          "mae_min": 7.2045,
+          "std_signed_error_min": 9.7461,
+          "median_error_min": 4.0,
+          "min_error_min": -9.0,
+          "max_error_min": 60.0,
+          "pct_within_5_min": 61.36,
+          "within_5_count": 54,
+          "early_count": 18,
+          "on_time_count": 5,
+          "late_count": 65
+        },
+        "sensitivity_no_long": {
+          "n": 87,
+          "mean_signed_error_min": 5.3333,
+          "mae_min": 6.5977,
+          "std_signed_error_min": 7.8573,
+          "median_error_min": 4.0,
+          "min_error_min": -9.0,
+          "max_error_min": 40.0,
+          "pct_within_5_min": 62.07,
+          "within_5_count": 54,
+          "early_count": 18,
+          "on_time_count": 5,
+          "late_count": 64
+        },
+        "College Area": {
+          "n": 39,
+          "mean_signed_error_min": 3.5385,
+          "mae_min": 5.0256,
+          "std_signed_error_min": 6.939,
+          "median_error_min": 3.0,
+          "min_error_min": -7.0,
+          "max_error_min": 27.0,
+          "pct_within_5_min": 76.92,
+          "within_5_count": 30,
+          "early_count": 9,
+          "on_time_count": 3,
+          "late_count": 27
+        },
+        "Busy Market": {
+          "n": 49,
+          "mean_signed_error_min": 7.8776,
+          "mae_min": 8.9388,
+          "std_signed_error_min": 11.2039,
+          "median_error_min": 5.0,
+          "min_error_min": -9.0,
+          "max_error_min": 60.0,
+          "pct_within_5_min": 48.98,
+          "within_5_count": 24,
+          "early_count": 9,
+          "on_time_count": 2,
+          "late_count": 38
+        },
+        "Peak": {
+          "n": 47,
+          "mean_signed_error_min": 7.0426,
+          "mae_min": 8.0638,
+          "std_signed_error_min": 10.9722,
+          "median_error_min": 4.0,
+          "min_error_min": -7.0,
+          "max_error_min": 60.0,
+          "pct_within_5_min": 59.57,
+          "within_5_count": 28,
+          "early_count": 10,
+          "on_time_count": 4,
+          "late_count": 33
+        },
+        "Off-peak": {
+          "n": 41,
+          "mean_signed_error_min": 4.7073,
+          "mae_min": 6.2195,
+          "std_signed_error_min": 8.0723,
+          "median_error_min": 3.0,
+          "min_error_min": -9.0,
+          "max_error_min": 40.0,
+          "pct_within_5_min": 63.41,
+          "within_5_count": 26,
+          "early_count": 8,
+          "on_time_count": 1,
+          "late_count": 32
+        },
+        "delivery_case_groups": {
+          "cancelled_valid": 5,
+          "completed_valid": 88,
+          "confirmed_error": 4,
+          "unfinished_valid": 5,
+          "unresolved": 8
+        },
+        "estimate_case_groups": {
+          "conflicting_duplicate_id": 2,
+          "eta_timing_uncertain": 3,
+          "exact_reupload": 1,
+          "initial_valid": 101,
+          "missing_or_invalid_estimate": 1,
+          "multiple_initial_etas": 2,
+          "timestamp_error": 3,
+          "update_revision": 1
+        }
+      }
+    },
+    "b": {
+      "description": "DEL-0002 (EST-0002): 20 minutes -> 1200 seconds",
+      "DEL-0002": {
+        "quoted_first_estimate_min": "20",
+        "actual_duration_min": "18",
+        "error_min": "-2",
+        "within_5_min": "True"
+      },
+      "metrics_identical_to_baseline": true,
+      "unit_correction_logged": [
+        {
+          "raw_row_id": "ER-0002",
+          "delivery_id": "DEL-0002",
+          "field_changed": "estimate_value_min",
+          "old_value": "1200 seconds",
+          "new_value": "20 minutes",
+          "action_type": "UNIT_STANDARDIZATION",
+          "evidence_source": "estimates_raw.csv",
+          "reason": "Converted seconds to minutes for comparison; raw fields preserved."
+        }
+      ],
+      "after": {
+        "raw_delivery_rows": 110,
+        "raw_estimate_rows": 114,
+        "primary": {
+          "n": 88,
+          "mean_signed_error_min": 5.8977,
+          "mae_min": 7.1477,
+          "std_signed_error_min": 9.7368,
+          "median_error_min": 4.0,
+          "min_error_min": -9.0,
+          "max_error_min": 60.0,
+          "pct_within_5_min": 62.5,
+          "within_5_count": 55,
+          "early_count": 18,
+          "on_time_count": 5,
+          "late_count": 65
+        },
+        "sensitivity_no_long": {
+          "n": 87,
+          "mean_signed_error_min": 5.2759,
+          "mae_min": 6.5402,
+          "std_signed_error_min": 7.841,
+          "median_error_min": 4.0,
+          "min_error_min": -9.0,
+          "max_error_min": 40.0,
+          "pct_within_5_min": 63.22,
+          "within_5_count": 55,
+          "early_count": 18,
+          "on_time_count": 5,
+          "late_count": 64
+        },
+        "College Area": {
+          "n": 39,
+          "mean_signed_error_min": 3.4103,
+          "mae_min": 4.8974,
+          "std_signed_error_min": 6.8622,
+          "median_error_min": 3.0,
+          "min_error_min": -7.0,
+          "max_error_min": 27.0,
+          "pct_within_5_min": 79.49,
+          "within_5_count": 31,
+          "early_count": 9,
+          "on_time_count": 3,
+          "late_count": 27
+        },
+        "Busy Market": {
+          "n": 49,
+          "mean_signed_error_min": 7.8776,
+          "mae_min": 8.9388,
+          "std_signed_error_min": 11.2039,
+          "median_error_min": 5.0,
+          "min_error_min": -9.0,
+          "max_error_min": 60.0,
+          "pct_within_5_min": 48.98,
+          "within_5_count": 24,
+          "early_count": 9,
+          "on_time_count": 2,
+          "late_count": 38
+        },
+        "Peak": {
+          "n": 47,
+          "mean_signed_error_min": 7.0426,
+          "mae_min": 8.0638,
+          "std_signed_error_min": 10.9722,
+          "median_error_min": 4.0,
+          "min_error_min": -7.0,
+          "max_error_min": 60.0,
+          "pct_within_5_min": 59.57,
+          "within_5_count": 28,
+          "early_count": 10,
+          "on_time_count": 4,
+          "late_count": 33
+        },
+        "Off-peak": {
+          "n": 41,
+          "mean_signed_error_min": 4.5854,
+          "mae_min": 6.0976,
+          "std_signed_error_min": 8.028,
+          "median_error_min": 3.0,
+          "min_error_min": -9.0,
+          "max_error_min": 40.0,
+          "pct_within_5_min": 65.85,
+          "within_5_count": 27,
+          "early_count": 8,
+          "on_time_count": 1,
+          "late_count": 32
+        },
+        "delivery_case_groups": {
+          "cancelled_valid": 5,
+          "completed_valid": 88,
+          "confirmed_error": 4,
+          "unfinished_valid": 5,
+          "unresolved": 8
+        },
+        "estimate_case_groups": {
+          "conflicting_duplicate_id": 2,
+          "eta_timing_uncertain": 3,
+          "exact_reupload": 1,
+          "initial_valid": 101,
+          "missing_or_invalid_estimate": 1,
+          "multiple_initial_etas": 2,
+          "timestamp_error": 3,
+          "update_revision": 1
+        }
+      }
+    },
+    "c": {
+      "description": "Exact copy of ER-0011 (DEL-0009/EST-0009) appended as ER-0115",
+      "ER-0011": {
+        "row_status": "VALID",
+        "include_in_metrics": "True"
+      },
+      "ER-0115": {
+        "row_status": "CONFIRMED_ERROR",
+        "include_in_metrics": "False",
+        "status_reason": "Exact re-upload of ER-0011 (every field except raw_row_id matches)"
+      },
+      "metrics_identical_to_baseline": true,
+      "after": {
+        "raw_delivery_rows": 110,
+        "raw_estimate_rows": 115,
+        "primary": {
+          "n": 88,
+          "mean_signed_error_min": 5.8977,
+          "mae_min": 7.1477,
+          "std_signed_error_min": 9.7368,
+          "median_error_min": 4.0,
+          "min_error_min": -9.0,
+          "max_error_min": 60.0,
+          "pct_within_5_min": 62.5,
+          "within_5_count": 55,
+          "early_count": 18,
+          "on_time_count": 5,
+          "late_count": 65
+        },
+        "sensitivity_no_long": {
+          "n": 87,
+          "mean_signed_error_min": 5.2759,
+          "mae_min": 6.5402,
+          "std_signed_error_min": 7.841,
+          "median_error_min": 4.0,
+          "min_error_min": -9.0,
+          "max_error_min": 40.0,
+          "pct_within_5_min": 63.22,
+          "within_5_count": 55,
+          "early_count": 18,
+          "on_time_count": 5,
+          "late_count": 64
+        },
+        "College Area": {
+          "n": 39,
+          "mean_signed_error_min": 3.4103,
+          "mae_min": 4.8974,
+          "std_signed_error_min": 6.8622,
+          "median_error_min": 3.0,
+          "min_error_min": -7.0,
+          "max_error_min": 27.0,
+          "pct_within_5_min": 79.49,
+          "within_5_count": 31,
+          "early_count": 9,
+          "on_time_count": 3,
+          "late_count": 27
+        },
+        "Busy Market": {
+          "n": 49,
+          "mean_signed_error_min": 7.8776,
+          "mae_min": 8.9388,
+          "std_signed_error_min": 11.2039,
+          "median_error_min": 5.0,
+          "min_error_min": -9.0,
+          "max_error_min": 60.0,
+          "pct_within_5_min": 48.98,
+          "within_5_count": 24,
+          "early_count": 9,
+          "on_time_count": 2,
+          "late_count": 38
+        },
+        "Peak": {
+          "n": 47,
+          "mean_signed_error_min": 7.0426,
+          "mae_min": 8.0638,
+          "std_signed_error_min": 10.9722,
+          "median_error_min": 4.0,
+          "min_error_min": -7.0,
+          "max_error_min": 60.0,
+          "pct_within_5_min": 59.57,
+          "within_5_count": 28,
+          "early_count": 10,
+          "on_time_count": 4,
+          "late_count": 33
+        },
+        "Off-peak": {
+          "n": 41,
+          "mean_signed_error_min": 4.5854,
+          "mae_min": 6.0976,
+          "std_signed_error_min": 8.028,
+          "median_error_min": 3.0,
+          "min_error_min": -9.0,
+          "max_error_min": 40.0,
+          "pct_within_5_min": 65.85,
+          "within_5_count": 27,
+          "early_count": 8,
+          "on_time_count": 1,
+          "late_count": 32
+        },
+        "delivery_case_groups": {
+          "cancelled_valid": 5,
+          "completed_valid": 88,
+          "confirmed_error": 4,
+          "unfinished_valid": 5,
+          "unresolved": 8
+        },
+        "estimate_case_groups": {
+          "conflicting_duplicate_id": 2,
+          "eta_timing_uncertain": 3,
+          "exact_reupload": 2,
+          "initial_valid": 101,
+          "missing_or_invalid_estimate": 1,
+          "multiple_initial_etas": 2,
+          "timestamp_error": 3,
+          "update_revision": 1
+        }
+      }
+    },
+    "d": {
+      "description": "arrival_at moved 5 minutes earlier for all 49 included Busy Market deliveries",
+      "shifted_count": 49,
+      "newly_excluded": [],
+      "after": {
+        "raw_delivery_rows": 110,
+        "raw_estimate_rows": 114,
+        "primary": {
+          "n": 88,
+          "mean_signed_error_min": 3.1136,
+          "mae_min": 6.0909,
+          "std_signed_error_min": 9.4813,
+          "median_error_min": 2.0,
+          "min_error_min": -14.0,
+          "max_error_min": 55.0,
+          "pct_within_5_min": 61.36,
+          "within_5_count": 54,
+          "early_count": 30,
+          "on_time_count": 7,
+          "late_count": 51
+        },
+        "sensitivity_no_long": {
+          "n": 87,
+          "mean_signed_error_min": 2.5172,
+          "mae_min": 5.5287,
+          "std_signed_error_min": 7.6991,
+          "median_error_min": 2.0,
+          "min_error_min": -14.0,
+          "max_error_min": 35.0,
+          "pct_within_5_min": 62.07,
+          "within_5_count": 54,
+          "early_count": 30,
+          "on_time_count": 7,
+          "late_count": 50
+        },
+        "College Area": {
+          "n": 39,
+          "mean_signed_error_min": 3.4103,
+          "mae_min": 4.8974,
+          "std_signed_error_min": 6.8622,
+          "median_error_min": 3.0,
+          "min_error_min": -7.0,
+          "max_error_min": 27.0,
+          "pct_within_5_min": 79.49,
+          "within_5_count": 31,
+          "early_count": 9,
+          "on_time_count": 3,
+          "late_count": 27
+        },
+        "Busy Market": {
+          "n": 49,
+          "mean_signed_error_min": 2.8776,
+          "mae_min": 7.0408,
+          "std_signed_error_min": 11.2039,
+          "median_error_min": 0.0,
+          "min_error_min": -14.0,
+          "max_error_min": 55.0,
+          "pct_within_5_min": 46.94,
+          "within_5_count": 23,
+          "early_count": 21,
+          "on_time_count": 4,
+          "late_count": 24
+        },
+        "Peak": {
+          "n": 47,
+          "mean_signed_error_min": 3.9574,
+          "mae_min": 6.8511,
+          "std_signed_error_min": 10.8226,
+          "median_error_min": 2.0,
+          "min_error_min": -9.0,
+          "max_error_min": 55.0,
+          "pct_within_5_min": 51.06,
+          "within_5_count": 24,
+          "early_count": 15,
+          "on_time_count": 6,
+          "late_count": 26
+        },
+        "Off-peak": {
+          "n": 41,
+          "mean_signed_error_min": 2.1463,
+          "mae_min": 5.2195,
+          "std_signed_error_min": 7.683,
+          "median_error_min": 2.0,
+          "min_error_min": -14.0,
+          "max_error_min": 35.0,
+          "pct_within_5_min": 73.17,
+          "within_5_count": 30,
+          "early_count": 15,
+          "on_time_count": 1,
+          "late_count": 25
+        },
+        "delivery_case_groups": {
+          "cancelled_valid": 5,
+          "completed_valid": 88,
+          "confirmed_error": 4,
+          "unfinished_valid": 5,
+          "unresolved": 8
+        },
+        "estimate_case_groups": {
+          "conflicting_duplicate_id": 2,
+          "eta_timing_uncertain": 3,
+          "exact_reupload": 1,
+          "initial_valid": 101,
+          "missing_or_invalid_estimate": 1,
+          "multiple_initial_etas": 2,
+          "timestamp_error": 3,
+          "update_revision": 1
+        }
+      }
+    },
+    "e": {
+      "description": "Row order shuffled in both raw CSV copies (headers preserved; shuffle seed 999)",
+      "metrics_identical_to_baseline": true,
+      "by_area_identical": true,
+      "by_peak_identical": true,
+      "delivery_statuses_identical": true,
+      "DEL-0008_baseline": [
+        {
+          "raw_row_id": "ER-0009",
+          "row_status": "VALID",
+          "include_in_metrics": "True"
+        },
+        {
+          "raw_row_id": "ER-0010",
+          "row_status": "CONFIRMED_ERROR",
+          "include_in_metrics": "False"
+        }
+      ],
+      "DEL-0008_after_shuffle": [
+        {
+          "raw_row_id": "ER-0010",
+          "row_status": "VALID",
+          "include_in_metrics": "True",
+          "status_reason": "Valid initial pickup-time ETA"
+        },
+        {
+          "raw_row_id": "ER-0009",
+          "row_status": "CONFIRMED_ERROR",
+          "include_in_metrics": "False",
+          "status_reason": "Exact re-upload of ER-0010 (every field except raw_row_id matches)"
+        }
+      ],
+      "after": {
+        "raw_delivery_rows": 110,
+        "raw_estimate_rows": 114,
+        "primary": {
+          "n": 88,
+          "mean_signed_error_min": 5.8977,
+          "mae_min": 7.1477,
+          "std_signed_error_min": 9.7368,
+          "median_error_min": 4.0,
+          "min_error_min": -9.0,
+          "max_error_min": 60.0,
+          "pct_within_5_min": 62.5,
+          "within_5_count": 55,
+          "early_count": 18,
+          "on_time_count": 5,
+          "late_count": 65
+        },
+        "sensitivity_no_long": {
+          "n": 87,
+          "mean_signed_error_min": 5.2759,
+          "mae_min": 6.5402,
+          "std_signed_error_min": 7.841,
+          "median_error_min": 4.0,
+          "min_error_min": -9.0,
+          "max_error_min": 40.0,
+          "pct_within_5_min": 63.22,
+          "within_5_count": 55,
+          "early_count": 18,
+          "on_time_count": 5,
+          "late_count": 64
+        },
+        "College Area": {
+          "n": 39,
+          "mean_signed_error_min": 3.4103,
+          "mae_min": 4.8974,
+          "std_signed_error_min": 6.8622,
+          "median_error_min": 3.0,
+          "min_error_min": -7.0,
+          "max_error_min": 27.0,
+          "pct_within_5_min": 79.49,
+          "within_5_count": 31,
+          "early_count": 9,
+          "on_time_count": 3,
+          "late_count": 27
+        },
+        "Busy Market": {
+          "n": 49,
+          "mean_signed_error_min": 7.8776,
+          "mae_min": 8.9388,
+          "std_signed_error_min": 11.2039,
+          "median_error_min": 5.0,
+          "min_error_min": -9.0,
+          "max_error_min": 60.0,
+          "pct_within_5_min": 48.98,
+          "within_5_count": 24,
+          "early_count": 9,
+          "on_time_count": 2,
+          "late_count": 38
+        },
+        "Peak": {
+          "n": 47,
+          "mean_signed_error_min": 7.0426,
+          "mae_min": 8.0638,
+          "std_signed_error_min": 10.9722,
+          "median_error_min": 4.0,
+          "min_error_min": -7.0,
+          "max_error_min": 60.0,
+          "pct_within_5_min": 59.57,
+          "within_5_count": 28,
+          "early_count": 10,
+          "on_time_count": 4,
+          "late_count": 33
+        },
+        "Off-peak": {
+          "n": 41,
+          "mean_signed_error_min": 4.5854,
+          "mae_min": 6.0976,
+          "std_signed_error_min": 8.028,
+          "median_error_min": 3.0,
+          "min_error_min": -9.0,
+          "max_error_min": 40.0,
+          "pct_within_5_min": 65.85,
+          "within_5_count": 27,
+          "early_count": 8,
+          "on_time_count": 1,
+          "late_count": 32
+        },
+        "delivery_case_groups": {
+          "cancelled_valid": 5,
+          "completed_valid": 88,
+          "confirmed_error": 4,
+          "unfinished_valid": 5,
+          "unresolved": 8
+        },
+        "estimate_case_groups": {
+          "conflicting_duplicate_id": 2,
+          "eta_timing_uncertain": 3,
+          "exact_reupload": 1,
+          "initial_valid": 101,
+          "missing_or_invalid_estimate": 1,
+          "multiple_initial_etas": 2,
+          "timestamp_error": 3,
+          "update_revision": 1
+        }
+      }
+    }
+  }
+}

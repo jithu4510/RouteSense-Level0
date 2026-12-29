@@ -1,0 +1,4 @@
+raw_row_id,delivery_id,field_changed,old_value,new_value,action_type,evidence_source,reason
+ER-0010,DEL-0008,include_in_metrics,raw row present,False (CONFIRMED_ERROR),EXACT_REUPLOAD_EXCLUSION,estimates_raw.csv (ER-0009 vs ER-0010),"Exact re-upload of earlier ETA message; kept for audit, excluded to prevent double-counting."
+DR-0006,DEL-0006,row_status,UNCERTAIN (near-identical review),VALID (confirmed distinct order),FOLLOWUP_RESOLUTION,followup_report.csv (FU-001: RCP-4418 / RCP-4419),Shop receipts verify two distinct orders picked up 1 minute apart by R-02.
+DR-0007,DEL-0007,row_status,UNCERTAIN (near-identical review),VALID (confirmed distinct order),FOLLOWUP_RESOLUTION,followup_report.csv (FU-001: RCP-4418 / RCP-4419),Shop receipts verify two distinct orders picked up 1 minute apart by R-02.
