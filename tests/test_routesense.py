@@ -252,3 +252,56 @@ def test_stop2_guard_and_change_test_outputs():
     assert data["tests"]["d"]["after"]["primary"]["n"] == 88
     assert data["tests"]["e"]["metrics_identical_to_baseline"] is True
     assert data["tests"]["e"]["delivery_statuses_identical"] is True
+
+
+def test_markdown_tables_aligned_and_match_metrics_json():
+    """Verify every Markdown table in final/ and root docs has consistent column counts."""
+    md_files = (
+        list((ROOT / "final").rglob("*.md"))
+        + [ROOT / "README.md", ROOT / "guide.md", ROOT / "facts.md", ROOT / "video_evidence.md"]
+    )
+    for md in md_files:
+        lines = md.read_text(encoding="utf-8").splitlines()
+        in_table = False
+        header_cols = None
+        for idx, line in enumerate(lines, 1):
+            s = line.strip()
+            if s.startswith("|") and s.endswith("|"):
+                ncols = len(s.replace(r"\|", "ESCAPED").split("|")[1:-1])
+                if not in_table:
+                    in_table = True
+                    header_cols = ncols
+                else:
+                    assert ncols == header_cols, (
+                        f"{md.relative_to(ROOT)}:{idx} expected {header_cols} cols, got {ncols}: {s}"
+                    )
+            else:
+                in_table = False
+                header_cols = None
+
+    # Specifically verify every column in Random-Only Subset table matches metrics_summary.json
+    summary = json.loads((ROOT / "final" / "metrics_summary.json").read_text(encoding="utf-8"))
+    report_lines = (ROOT / "final" / "summary_report.md").read_text(encoding="utf-8").splitlines()
+    start = next(
+        i for i, ln in enumerate(report_lines)
+        if ln.startswith("### Random-Only Subset vs. Built-In Expected Offset")
+    )
+    header = [c.strip() for c in report_lines[start + 1].split("|")[1:-1]]
+    assert header == [
+        "Area", "Period", "n", "Empirical Mean (min)",
+        "Expected Offset (min)", "MAE (min)", "SD (min)",
+    ]
+    rows = []
+    for ln in report_lines[start + 3:]:
+        if not ln.strip().startswith("|"):
+            break
+        rows.append([c.strip() for c in ln.split("|")[1:-1]])
+    assert len(rows) == len(summary["random_by_area_peak"])
+    for cells in rows:
+        area, period, n_s, emp_s, exp_s, mae_s, sd_s = cells
+        m = summary["random_by_area_peak"][f"{area} | {period}"]
+        assert int(n_s) == m["n"]
+        assert emp_s == f"{m['mean_signed_error_min']:+.2f}"
+        assert exp_s == f"{m['expected_model_offset_min']:+.3f}"
+        assert mae_s == f"{m['mae_min']:.2f}"
+        assert sd_s == f"{m['std_signed_error_min']:.2f}"
