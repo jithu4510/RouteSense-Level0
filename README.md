@@ -81,3 +81,4 @@ Compare the printed values with the worksheet in `final/hand_checks/` for the sa
 ## Reproduction Status
 - **Git commit and fresh-clone check:** **NOT RUN** (files were uploaded through the GitHub website without local Git).
 - **ZIP download check:** raw checksums, the pipeline, the notebook, the `DEL-0001` lookup and the change tests passed. Tests were 10 of 11 because `.gitattributes` was missing from the upload.
+- **Rerun after adding `.gitattributes`:** a fresh ZIP download passed 11 of 11 tests.
