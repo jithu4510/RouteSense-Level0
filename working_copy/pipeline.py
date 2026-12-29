@@ -1807,15 +1807,19 @@ def write_summary_report(path: Path, summary: dict[str, Any]) -> None:
         fmt_row("scooter", summary["by_method"]["scooter"]),
         "",
         "### Random-Only Subset vs. Built-In Expected Offset (DEL-0033..DEL-0110)",
-        "| Group | n | Empirical Mean (min) | Expected Offset (min) | MAE (min) | SD (min) |",
-        "|---|---:|---:|---:|---:|---:|",
+        "| Area | Period | n | Empirical Mean (min) | Expected Offset (min) | MAE (min) | SD (min) |",
+        "|---|---|---:|---:|---:|---:|---:|",
     ])
     for k, m in summary["random_by_area_peak"].items():
+        area_label, period_label = [part.strip() for part in k.split(" | ", 1)]
         if m["n"] == 0:
-            lines.append(f"| {k} | 0 | — | {m['expected_model_offset_min']:+.3f} | — | — |")
+            lines.append(
+                f"| {area_label} | {period_label} | 0 | — | "
+                f"{m['expected_model_offset_min']:+.3f} | — | — |"
+            )
         else:
             lines.append(
-                f"| {k} | {m['n']} | {m['mean_signed_error_min']:+.2f} | "
+                f"| {area_label} | {period_label} | {m['n']} | {m['mean_signed_error_min']:+.2f} | "
                 f"{m['expected_model_offset_min']:+.3f} | {m['mae_min']:.2f} | {m['std_signed_error_min']:.2f} |"
             )
 
