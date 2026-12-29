@@ -41,8 +41,8 @@
 | scooter | 48 | +6.23 | 7.48 | 11.31 | 62.50% (30/48) |
 
 ### Random-Only Subset vs. Built-In Expected Offset (DEL-0033..DEL-0110)
-| Group | n | Empirical Mean (min) | Expected Offset (min) | MAE (min) | SD (min) |
-|---|---:|---:|---:|---:|---:|
+| Area | Period | n | Empirical Mean (min) | Expected Offset (min) | MAE (min) | SD (min) |
+|---|---|---:|---:|---:|---:|---:|
 | College Area | Off-peak | 15 | +2.60 | +1.575 | 4.73 | 5.37 |
 | College Area | Peak | 18 | +4.67 | +4.400 | 5.89 | 8.74 |
 | Busy Market | Off-peak | 19 | +7.11 | +3.675 | 8.47 | 10.31 |
