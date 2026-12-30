@@ -49,8 +49,9 @@
 
 ## Implementation
 - `working_copy/pipeline.py` (Python 3.12 stdlib only; one-shot CLI: `generate-raw`, `verify-raw`, `run`, `lookup`, `check-stop2`).
+- `working_copy/run_change_tests.py` (runs Stop 2 change tests a–e on separate isolated copies of `raw/` without modifying `raw/` or `working_copy/predictions_stop2.md`).
 - `working_copy/analysis.ipynb` (pandas + matplotlib independent check, executed from clean kernel via `nbclient`).
-- `tests/test_routesense.py` (11 pytest checks; all pass).
+- `tests/test_routesense.py` (12 pytest checks; all pass).
 - `final/corrections_log.csv` (3 audit rows: `ER-0010` exact re-upload exclusion; `DR-0006` and `DR-0007` follow-up resolution via `FU-001`).
 - `final/concerns_register.csv` (17 concerns, `C-01`–`C-17`).
 - `final/hand_checks/hand_check_01.md`–`05.md` (`DEL-0001`, `DEL-0003`, `DEL-0004`, `DEL-0011`, `DEL-0020`).
