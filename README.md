@@ -40,14 +40,14 @@ Extract the ZIP, then open a terminal inside the `RouteSense-Level0-main` folder
    ```powershell
    .\.venv\Scripts\python.exe -m pytest tests/test_routesense.py -v
    ```
-   Expected output: `11 passed`.
+   Expected output: `12 passed`.
 
 5. **Execute the notebook from a clean kernel** (this overwrites `working_copy/analysis.ipynb` with the new outputs)
    ```powershell
    .\.venv\Scripts\python.exe -c "import nbformat; from nbclient import NotebookClient; nb = nbformat.read('working_copy/analysis.ipynb', as_version=4); NotebookClient(nb, timeout=120, kernel_name='python3').execute(); nbformat.write(nb, 'working_copy/analysis.ipynb'); print('NOTEBOOK EXECUTED OK')"
    ```
    Expected output: `NOTEBOOK EXECUTED OK`.
-   *(Uses `nbclient` directly because Windows Application Control blocked a `turbohtml` DLL during `nbconvert` on the development machine.)*
+   *(Uses `nbclient` directly because Windows Application Control blocked a `turbohtml` DLL during `nbconvert` on the development machine. On this Windows machine, the command printed `NOTEBOOK EXECUTED OK` with all 7 code cells executed and no cell errors, but the process exited non-zero during Windows shutdown.)*
 
 ## How to Check One Delivery by ID
 
@@ -81,4 +81,4 @@ Compare the printed values with the worksheet in `final/hand_checks/` for the sa
 ## Reproduction Status
 - **Git commit and fresh-clone check:** **NOT RUN** (files were uploaded through the GitHub website without local Git).
 - **ZIP download check:** raw checksums, the pipeline, the notebook, the `DEL-0001` lookup and the change tests passed. Tests were 10 of 11 because `.gitattributes` was missing from the upload.
-- **Rerun after adding `.gitattributes`:** a fresh ZIP download passed 11 of 11 tests.
+- **Rerun after adding `.gitattributes`:** a fresh ZIP download passed 11 of 11 tests. A 12th test (report table alignment) was added afterwards, and all 12 pass.
